@@ -25,9 +25,11 @@ MAX_WORDS = 120
 
 
 def validate(text: str) -> None:
-    assert text, "text must not be empty"
-    assert text == text.strip(), "text must not be padded"
-    assert "  " not in text, "text must not contain double spaces"
+    assert text, "the tree has nothing to say"
+    assert text == text.strip(), "speech must not be padded"
+    assert "  " not in text, "speech must not contain double spaces"
+    assert "December 26" in text, "the date is the whole point"
+    assert text.count("\n\n") == 2, "three beats: quit, grievances, kicker"
     assert len(text) <= MAX_CHARS, f"text exceeds {MAX_CHARS} characters"
     assert len(text.split()) <= MAX_WORDS, f"text exceeds {MAX_WORDS} words"
 
